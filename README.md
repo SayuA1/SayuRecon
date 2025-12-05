@@ -54,9 +54,11 @@ SayuRecon/
 ├── sayurecon.py
 ├── modules/
 │ ├── subdomains.py
+│ ├── livehosts.py
 │ ├── techdetect.py
 │ ├── wafcheck.py
 │ ├── reverseip.py
+│ ├── port_scan.py
 │ ├── screenshots.py
 │ └── recon_utils.py
 ├── requirements.txt
@@ -75,9 +77,22 @@ source venv/bin/activate   # Linux / WSL
 # 3️⃣ Gerekli paketleri yükle
 pip install -r requirements.txt
 
-# 4️⃣ Chromium ve Chromedriver yükle (WSL/Linux)
-sudo apt update
-sudo apt install -y chromium-browser chromium-chromedriver
+# 4️⃣ Gerekli araçları yükle (Linux / WSL)
+  ✔ subfinder
+  sudo apt install subfinder
+
+  ✔ whatweb
+  sudo apt install whatweb
+
+  ✔ wafw00f
+  pip install wafw00f
+
+  ✔ nmap
+  sudo apt install nmap
+
+  ✔ Chromium + ChromeDriver
+  sudo apt update
+  sudo apt install -y chromium-browser chromium-chromedriver
 
 # 5️⃣ SayuRecon'u çalıştır
 python3 sayurecon.py -u example.com -o output
